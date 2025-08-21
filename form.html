@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buat Account Baru</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        form {
+            background: #fff;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            max-width: 500px;
+            width: 100%;
+        }
+
+        h1 {
+            text-align: center;
+            color: #0077cc;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+
+        h3 {
+            text-align: center;
+            color: #005f99;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: #333;
+        }
+
+        input[type="text"], select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        input[type="text"]:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #0077cc;
+            box-shadow: 0 0 5px rgba(0, 119, 204, 0.3);
+        }
+
+        input[type="radio"], input[type="checkbox"] {
+            margin-right: 8px;
+        }
+
+        p {
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 12px;
+            background: #0077cc;
+            border: none;
+            border-radius: 6px;
+            color: #fff;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background: #005f99;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            form {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h3 {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <form action="welcome.html" method="get">
+        <h1>Buat Account Baru</h1>
+        <h3>Sign Up Form</h3>
+
+        <label for="fname">First Name</label>
+        <input type="text" id="fname" name="first_name" required>
+
+        <label for="lname">Last Name</label>
+        <input type="text" id="lname" name="last_name" required>
+
+        <p>Gender</p>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female" required>
+        <label for="female">Female</label>
+
+        <p>Nationality</p>
+        <select id="nationality" name="nationality" required>
+            <option value="" disabled selected hidden>Country</option>
+            <option value="Indonesia">Indonesia</option>
+            <option value="Amerika">Amerika</option>
+            <option value="Inggris">Inggris</option>
+        </select>
+
+        <p>Language Spoken</p>
+        <input type="checkbox" id="bahasa1" name="Language[]" value="Bahasa Indonesia">
+        <label for="bahasa1">Bahasa Indonesia</label><br>
+        <input type="checkbox" id="bahasa2" name="Language[]" value="Bahasa Inggris">
+        <label for="bahasa2">Bahasa Inggris</label><br>
+        <input type="checkbox" id="bahasa3" name="Language[]" value="Other">
+        <label for="bahasa3">Other</label><br><br>
+
+        <label for="bio">Bio</label>
+        <textarea id="bio" name="bio" rows="4"></textarea>
+
+        <input type="submit" value="Sign Up">
+    </form>
+
+</body>
+</html>

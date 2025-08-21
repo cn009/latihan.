@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data</title>
+    <style>
+        body {
+            background: #f4f7f8;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            max-width: 600px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 12px 15px;
+        }
+
+        thead {
+            background: #0077cc;
+            color: #fff;
+        }
+
+        th.nama {
+            background-color: #555;
+            font-weight: bold;
+        }
+
+        th.nilai {
+            background-color: #ffeb3b;
+            font-weight: bold;
+            color: #333;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f0f4f8;
+        }
+
+        tr:hover {
+            background-color: #d9e2ec;
+        }
+
+        a {
+            display: inline-block;
+            margin: 15px 10px 0 10px;
+            padding: 10px 20px;
+            background: #0077cc;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: 0.3s;
+            font-weight: 500;
+        }
+
+        a:hover {
+            background: #005f99;
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 600px) {
+            table {
+                width: 100%;
+            }
+
+            th, td {
+                padding: 8px 10px;
+            }
+
+            a {
+                padding: 8px 15px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th class="nama" rowspan="2">Nama</th>
+                <th class="nilai" colspan="3">Nilai</th>
+            </tr>
+            <tr>
+                <th>Kimia</th>
+                <th>Fisika</th>
+                <th>Biologi</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Robby</td>
+                <td>76</td>
+                <td>80</td>
+                <td>81</td>
+            </tr>
+            <tr>
+                <td>Rendy</td>
+                <td>84</td>
+                <td>70</td>
+                <td>75</td>
+            </tr>
+            <tr>
+                <td>Alfian</td>
+                <td>96</td>
+                <td>70</td>
+                <td>71</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <a href="index.html">Kembali ke Halaman Index</a>
+    <a href="form.html">Kembali ke Formulir</a>
+</body>
+</html>
